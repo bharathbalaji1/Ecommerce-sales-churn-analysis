@@ -1,0 +1,38 @@
+{
+  "cutoff": "2011-09-01",
+  "label_window_days": 90,
+  "customers_modelled": 3317,
+  "churn_rate_pct": 43.8,
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.6699,
+      "roc_auc": 0.7344
+    },
+    "random_forest": {
+      "accuracy": 0.6253,
+      "roc_auc": 0.7021
+    }
+  },
+  "top_churn_drivers": [
+    {
+      "feature": "total_units",
+      "importance": 0.1582
+    },
+    {
+      "feature": "monetary",
+      "importance": 0.1509
+    },
+    {
+      "feature": "recency_days",
+      "importance": 0.1421
+    },
+    {
+      "feature": "avg_basket",
+      "importance": 0.1245
+    },
+    {
+      "feature": "avg_order_value",
+      "importance": 0.1189
+    }
+  ]
+}

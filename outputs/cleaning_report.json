@@ -1,0 +1,15 @@
+{
+  "raw_rows": 541909,
+  "after_dedup": 536641,
+  "after_dropping_missing_customer": 401604,
+  "after_dropping_cancellations": 392732,
+  "after_dropping_non_positive": 392692,
+  "clean_rows": 392692,
+  "rows_removed": 149217,
+  "period_start": "2010-12-01",
+  "period_end": "2011-12-09",
+  "customers": 4338,
+  "invoices": 18532,
+  "countries": 37,
+  "total_revenue_gbp": 8887208.89
+}

@@ -1,0 +1,13 @@
+# Raw / cleaned data is downloaded, not committed
+data/
+*.xlsx
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/

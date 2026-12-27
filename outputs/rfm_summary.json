@@ -1,0 +1,65 @@
+{
+  "snapshot_date": "2011-12-10",
+  "segments": [
+    {
+      "segment": "Champions",
+      "customers": 1121,
+      "revenue": 5857798.93,
+      "avg_recency_days": 13.0,
+      "avg_frequency": 10.05,
+      "avg_monetary": 5225.51,
+      "customer_share_pct": 25.84,
+      "revenue_share_pct": 65.91
+    },
+    {
+      "segment": "Loyal Customers",
+      "customers": 821,
+      "revenue": 1380847.52,
+      "avg_recency_days": 37.19,
+      "avg_frequency": 3.69,
+      "avg_monetary": 1681.91,
+      "customer_share_pct": 18.93,
+      "revenue_share_pct": 15.54
+    },
+    {
+      "segment": "At Risk",
+      "customers": 661,
+      "revenue": 823912.44,
+      "avg_recency_days": 150.64,
+      "avg_frequency": 3.41,
+      "avg_monetary": 1246.46,
+      "customer_share_pct": 15.24,
+      "revenue_share_pct": 9.27
+    },
+    {
+      "segment": "Lost / Hibernating",
+      "customers": 1074,
+      "revenue": 523803.28,
+      "avg_recency_days": 216.68,
+      "avg_frequency": 1.1,
+      "avg_monetary": 487.71,
+      "customer_share_pct": 24.76,
+      "revenue_share_pct": 5.89
+    },
+    {
+      "segment": "Needs Attention",
+      "customers": 351,
+      "revenue": 158607.28,
+      "avg_recency_days": 52.5,
+      "avg_frequency": 1.16,
+      "avg_monetary": 451.87,
+      "customer_share_pct": 8.09,
+      "revenue_share_pct": 1.78
+    },
+    {
+      "segment": "New / Promising",
+      "customers": 310,
+      "revenue": 142239.44,
+      "avg_recency_days": 18.1,
+      "avg_frequency": 1.25,
+      "avg_monetary": 458.84,
+      "customer_share_pct": 7.15,
+      "revenue_share_pct": 1.6
+    }
+  ]
+}

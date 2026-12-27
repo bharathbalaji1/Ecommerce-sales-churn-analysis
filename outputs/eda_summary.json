@@ -1,0 +1,18 @@
+{
+  "total_revenue_gbp": 8887208.89,
+  "period": "2010-12-01 to 2011-12-09",
+  "transactions": 392692,
+  "orders": 18532,
+  "customers": 4338,
+  "countries": 37,
+  "avg_order_value_gbp": 479.56,
+  "repeat_customers": 2845,
+  "repeat_customer_rate_pct": 65.58,
+  "repeat_customer_revenue_share_pct": 93.09,
+  "top_product": "PAPER CRAFT , LITTLE BIRDIE",
+  "top_product_revenue_gbp": 168469.6,
+  "top_country": "United Kingdom",
+  "top_country_revenue_share_pct": 81.97,
+  "best_month": "2011-11-01",
+  "best_month_revenue_gbp": 1156205.61
+}
